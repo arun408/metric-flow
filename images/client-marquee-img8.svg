@@ -1,0 +1,67 @@
+<svg width="130" height="28" viewBox="0 0 130 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_380_379)">
+<mask id="mask0_380_379" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="130" height="28">
+<path d="M130 0H0V28H130V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_380_379)">
+<mask id="mask1_380_379" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="130" height="28">
+<path d="M130 0H0V28H130V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_380_379)">
+<mask id="mask2_380_379" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="130" height="28">
+<path d="M130 0H0V28H130V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask2_380_379)">
+<mask id="mask3_380_379" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="130" height="28">
+<path d="M130 0H0V28H130V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask3_380_379)">
+<mask id="mask4_380_379" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="130" height="28">
+<path d="M130 0H0V28H130V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask4_380_379)">
+<mask id="mask5_380_379" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="130" height="28">
+<path d="M130 0H0V28H130V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask5_380_379)">
+<mask id="mask6_380_379" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="130" height="28">
+<path d="M130 0H0V28H130V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask6_380_379)">
+<mask id="mask7_380_379" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="130" height="28">
+<path d="M130 0H0V28H130V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask7_380_379)">
+<mask id="mask8_380_379" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="130" height="28">
+<path d="M130 0H0V28H130V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask8_380_379)">
+<mask id="mask9_380_379" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="130" height="28">
+<path d="M130 0H0V28H130V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask9_380_379)">
+<path d="M10.112 28.0001V19.359H17.2821V18.8075L0 1.52539V28.0001H10.112Z" fill="#14161F"/>
+<path d="M18.7016 0V8.64105H11.5312V9.19264L28.8134 26.4747V0H18.7016Z" fill="#14161F"/>
+<path d="M57.1978 2.14844V22.4119H54.556L43.9308 6.2998V22.4119H41.2891V2.14844H43.9308L54.556 18.2315V2.14844H57.1978Z" fill="#14161F"/>
+<path d="M68.5782 22.6737C64.0494 22.6737 60.7109 19.4803 60.7109 14.429C60.7109 9.40665 63.9333 6.24219 68.5782 6.24219C73.194 6.24219 76.2133 9.49364 76.2133 13.8483C76.2133 14.429 76.1843 14.8934 76.1262 15.445H63.4106C63.6139 18.6674 65.8783 20.4383 68.5781 20.4383C70.9586 20.4383 72.4682 19.2191 73.0488 17.5062H75.8938C75.0811 20.4093 72.5263 22.6737 68.5782 22.6737ZM63.4398 13.2967H73.4844C73.5134 10.1904 71.1909 8.47757 68.462 8.47757C65.8783 8.47757 63.7299 10.1904 63.4398 13.2967Z" fill="#14161F"/>
+<path d="M84.2264 16.4906L80.5976 22.4128H77.8398L82.9782 14.5165L77.8398 6.50391H80.8299L84.6039 12.3973L88.2038 6.50391H90.9616L85.8522 14.3712L90.9906 22.4127H88.0004L84.2264 16.4906Z" fill="#14161F"/>
+<path d="M94.1824 8.67959H92.1211V6.50227H94.1824V2.49609H96.8241V6.50227H100.976V8.67971H96.8241V18.0566C96.8241 19.6242 97.4048 20.1757 99.0304 20.1757H100.976V22.4111H98.5948C95.7789 22.4111 94.1823 21.2498 94.1823 18.0566L94.1824 8.67959Z" fill="#14161F"/>
+<path d="M111.051 22.6737C106.522 22.6737 103.184 19.4803 103.184 14.429C103.184 9.40665 106.406 6.24219 111.051 6.24219C115.667 6.24219 118.686 9.49364 118.686 13.8483C118.686 14.429 118.657 14.8934 118.599 15.445H105.883C106.087 18.6674 108.351 20.4383 111.051 20.4383C113.431 20.4383 114.941 19.2191 115.522 17.5062H118.367C117.554 20.4093 114.999 22.6737 111.051 22.6737ZM105.913 13.2967H115.957C115.986 10.1904 113.664 8.47757 110.935 8.47757C108.351 8.47757 106.203 10.1904 105.913 13.2967Z" fill="#14161F"/>
+<path d="M124.81 22.4119H122.168V6.50313H124.81V9.08697C125.71 7.31605 127.423 6.21289 129.948 6.21289V8.94178H129.252C126.726 8.94178 124.81 10.0738 124.81 13.7607V22.4119Z" fill="#14161F"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_380_379">
+<rect width="130" height="28" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metric Flow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Caslon+Condensed:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <section class="hero-section container-fluid p-0 m-0 overflow-hidden position-relative">
+        <video class="hero-video" autoplay muted loop playsinline poster="images/hero-bg.jpg">
+            <source src="images/hero-bg-video.mp4" type="video/mp4">
+            <source src="images/hero_bg_video.webm" type="video/webm">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="container position-relative hero-container">
+            <nav class="navbar navbar-expand-lg hero-navbar mx-auto bg-white rounded-4">
+                <a href="#" class="navbar-brand logo" id="top">
+                    <img src="images/logo.png" alt="logo" class="img-fluid">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#heroNavbar" aria-controls="heroNavbar" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="heroNavbar">
+                    <ul class="navbar-nav mx-auto align-items-lg-center gap-lg-4">
+                        <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#faqs">FAQs</a></li>
+                    </ul>
+                    <a href="#get-started" class="btn hero-nav-btn">Get started</a>
+                </div>
+            </nav>
+            <div class="hero-content text-center">
+                <div class="hero-badge text-white">Launching on Platform Tuesday, July 30</div>
+                <h1 class="hero-title text-white">Your metrics, <br class="d-lg-block d-none">finally in <span>one place</span></h1>
+                <p class="hero-description mx-auto">MetricFlow connects every tool you use into one live <br class="d-lg-block d-none">dashboard. No SQL. No exports. No Monday morning panic.</p>
+                <form action="#" method="post" class="hero-form">
+                    <input type="email" class="form-control" placeholder="Enter your email" required name="email">
+                    <button type="submit" class="btn hero-submit-btn">Get early access <span>→</span></button>
+                </form>
+                <div class="hero-features">
+                    <span>Free early access</span>
+                    <span class="feature-dot"></span>
+                    <span>No credit card</span>
+                    <span class="feature-dot"></span>
+                    <span>2,447 already joined</span>
+                </div>
+                <div class="hero-dashboard">
+                    <img src="images/hero-img.png" alt="hero img" class="img-fluid rounded w-100">
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Client section -->
+<section class="container-fluid client-section">
+    <div class="container">
+        <div class="hero-client d-flex flex-column justify-content-center">
+            <div class="hero-client-text text-center">
+                Trusted by founders building the next big thing
+            </div>
+            <div class="client-marquee-wrapper overflow-hidden position-relative">
+                <div class="client-marquee">
+                    <div class="client-marquee-group d-flex align-items-center">
+                        <img src="images/client-marquee-img1.svg" alt="brand">
+                        <img src="images/client-marquee-img2.svg" alt="brand">
+                        <img src="images/client-marquee-img3.svg" alt="brand">
+                        <img src="images/client-marquee-img4.svg" alt="brand">
+                        <img src="images/client-marquee-img5.svg" alt="brand">
+                        <img src="images/client-marquee-img6.svg" alt="brand">
+                        <img src="images/client-marquee-img7.svg" alt="brand">
+                        <img src="images/client-marquee-img8.svg" alt="brand">
+                        <img src="images/client-marquee-img9.svg" alt="brand">
+                    </div>
+                    <div class="client-marquee-group d-flex align-items-center" aria-hidden="true">
+                        <img src="images/client-marquee-img1.svg" alt="">
+                        <img src="images/client-marquee-img2.svg" alt="">
+                        <img src="images/client-marquee-img3.svg" alt="">
+                        <img src="images/client-marquee-img4.svg" alt="">
+                        <img src="images/client-marquee-img5.svg" alt="">
+                        <img src="images/client-marquee-img6.svg" alt="">
+                        <img src="images/client-marquee-img7.svg" alt="">
+                        <img src="images/client-marquee-img8.svg" alt="">
+                        <img src="images/client-marquee-img9.svg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Countdown section -->
+<section class="container-fluid countdown-section">
+    <div class="container">
+        <div class="row">
+            <div class="countdown-section-wrapper d-flex align-items-center justify-content-center flex-wrap">
+                <div class="col-md-3 col-12 d-flex align-items-center justify-content-center">
+                    <h2 class="m-0 countdown-title">Launching in</h2>
+                </div>
+                <div class="col-md-6 col-12 countdown-item d-flex align-items-center justify-content-center">
+                    <div class="countdown-info d-flex align-items-center flex-column justify-content-center" style="gap: 10px;">
+                        <div class="days countdown-days d-flex align-items-center justify-content-center">
+                            <div class="digit">3</div>
+                            <div class="digit">6</div>
+                            <div class="digit">5</div>
+                        </div>
+                        <div class="countdown-days-text">DAYS</div>
+                    </div>
+                    <div class="countdown-dots">:</div>
+                    <div class="countdown-info d-flex align-items-center flex-column justify-content-center" style="gap: 10px;">
+                        <div class="hours countdown-days d-flex align-items-center justify-content-center">
+                            <div class="digit">0</div>
+                            <div class="digit">8</div>
+                        </div>
+                        <div class="countdown-days-text">HRS</div>
+                    </div>
+                    <div class="countdown-dots">:</div>
+                    <div class="countdown-info d-flex align-items-center flex-column justify-content-center" style="gap: 10px;">
+                        <div class="minutes countdown-days d-flex align-items-center justify-content-center">
+                            <div class="digit">4</div>
+                            <div class="digit">2</div>
+                        </div>
+                        <div class="countdown-days-text">MIN</div>
+                    </div>
+                    <div class="countdown-dots">:</div>
+                    <div class="countdown-info d-flex align-items-center flex-column justify-content-center" style="gap: 10px;">
+                        <div class="seconds countdown-days d-flex align-items-center justify-content-center">
+                            <div class="digit">5</div>
+                            <div class="digit">9</div>
+                        </div>
+                        <div class="countdown-days-text">SEC</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-12 d-flex align-items-center justify-content-center">
+                    <a href="#" class="notify-btn">Notify me</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Feature section -->
+<section class="container-fluid feature-section" id="features">
+    <div class="container">
+        <div class="row g-3 feature-section-title">
+            <div class="col-12 col-lg-8">
+                <div class="feature-left d-flex align-items-start flex-column justify-content-center">
+                    <span class="badge pre-badge">What you get</span>
+                    <h2 class="m-0">Every metric. One screen.</h2>
+                </div>
+            </div>
+            <div class="col-12 col-lg-4">
+                <div class="feature-section-content d-flex h-100 align-items-end">
+                    <p class="m-0 text-lg-end">Created for founders tired of jumping between tabs to track their business.</p>
+                </div>
+            </div>
+        </div>
+        <div class="row g-3 feature-row-one mb-3">
+            <div class="col-12 col-md-6">
+                <div class="feature-one h-100 d-flex flex-column">
+                    <div class="feature-one-top d-flex align-items-center justify-content-center flex-grow-1">
+                        <img src="images/feature-one-img.png" alt="feature image" class="img-fluid object-fit-cover">
+                    </div>
+                    <div class="feature-one-bottom d-flex flex-column">
+                        <h3 class="feature-one-title">12 integrations, zero code</h3>
+                        <p class="feature-one-description m-0">Link your apps in minutes and pull data from all your platforms.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="feature-two h-100 d-flex flex-column">
+                    <div class="feature-two-top d-flex align-items-center justify-content-center flex-grow-1">
+                        <img src="images/feature-two-img.svg" alt="feature image" class="img-fluid object-fit-cover">
+                    </div>
+                    <div class="feature-two-bottom d-flex flex-column">
+                        <h3 class="feature-two-title">Shareable reports in one click</h3>
+                        <p class="feature-two-description m-0">Generate investor updates or team reports from live data without manual formatting.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row feature-row-two mb-3">
+            <div class="col-12">
+                <div class="feature-row-two-wrapper">
+                    <div class="row g-3">
+                        <div class="col-12 col-md-6">
+                            <div class="feature-row-two-left h-100 d-flex flex-column justify-content-between">
+                                <div class="feature-row-two-top">
+                                    <h3>Revenue intelligence, not numbers</h3>
+                                    <p class="m-0">See MRR, ARR, churn, and expansion side by side with automatic trend detection so you catch problems before your investors do.</p>
+                                </div>
+                                <div class="feature-row-two-bottom d-flex gap-2 flex-wrap">
+                                    <div class="badge badges">MRR</div>
+                                    <div class="badge badges">ARR</div>
+                                    <div class="badge badges">Churn</div>
+                                    <div class="badge badges">Expansion</div>
+                                    <div class="badge badges">Net revenue</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="feature-row-two-img-wrap h-100">
+                                <img src="images/feature-row-two-img.png" alt="feature graph" class="img-fluid object-fit-cover rounded-5 w-100 h-100 d-block">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row feature-row-three g-3">
+            <div class="col-6 col-md-4">
+                <div class="feature-item h-100 d-flex flex-column align-items-start">
+                    <div class="feature-icon">
+                        <img src="images/feature-icon-img-1.svg" alt="feature icon" class="img-fluid w-100 h-100 object-fit-contain d-block">
+                    </div>
+                    <div class="feature-info d-flex flex-column gap-2">
+                        <h3 class="feature-title m-0">5 minutes to first insight</h3>
+                        <p class="feature-description m-0">Sign up, connect a source, and your dashboard is live.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="feature-item h-100 d-flex flex-column align-items-start">
+                    <div class="feature-icon">
+                        <img src="images/feature-icon-img-2.svg" alt="feature icon" class="img-fluid w-100 h-100 object-fit-contain d-block">
+                    </div>
+                    <div class="feature-info d-flex flex-column gap-2">
+                        <h3 class="feature-title m-0">Alert before they become fires</h3>
+                        <p class="feature-description m-0">Get a Slack ping when churn spikes or a campaign tanks.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="feature-item h-100 d-flex flex-column align-items-start">
+                    <div class="feature-icon">
+                        <img src="images/feature-icon-img-3.svg" alt="feature icon" class="img-fluid w-100 h-100 object-fit-contain d-block">
+                    </div>
+                    <div class="feature-info d-flex flex-column gap-2">
+                        <h3 class="feature-title m-0">AI-powered anomaly detection</h3>
+                        <p class="feature-description m-0">MetricFlow spots unusual patterns before you would.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- left right section -->
+<section class="left-right-section container-fluid js-scroll-reveal">
+    <div class="container">
+        <div class="row g-4 align-items-stretch">
+            <div class="col-12 col-md-6">
+                <div class="left-img-wrap h-100 position-relative">
+                    <img src="images/left-img.png" alt="image" class="img-fluid object-fit-cover w-100 h-100 d-block rounded-4">
+                    <div class="dashboard-img-wrap">
+                    <img src="images/dashboard-img.svg" alt="dashboard" class="w-100 h-100 object-fit-contain dashboard-img">
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="right-item h-100 d-flex flex-column justify-content-center align-items-start">
+                    <div class="right-top d-flex flex-column align-items-start">
+                        <span class="badge pre-badge">Real-time metrics</span>
+                        <h2 class="mb-lg-4 mb-0">See your whole business at a glance</h2>
+                        <p class="m-0">Skip switching between five dashboards for one answer. MetricFlow unifies revenue, growth, and retention in a single live view that updates automatically as data shifts.</p>
+                    </div>
+                    <div class="divider"></div>
+                    <ul class="p-0 m-0 d-flex flex-column gap-2 gap-lg-3">
+                        <li class="d-flex gap-2">
+                            <i class="bi bi-check2 list-icon"></i>
+                            <p class="m-0 list-text">Live MRR, ARR, and churn tracking</p>
+                        </li>
+                        <li class="d-flex gap-2">
+                            <i class="bi bi-check2 list-icon"></i>
+                            <p class="m-0 list-text">Automatic trend detection and forecasts</p>
+                        </li>
+                        <li class="d-flex gap-2">
+                            <i class="bi bi-check2 list-icon"></i>
+                            <p class="m-0 list-text">Custom widgets you arrange your way</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="right-item h-100 d-flex flex-column justify-content-center align-items-start">
+                    <div class="right-top d-flex flex-column align-items-start">
+                        <span class="badge pre-badge">Smart alerts</span>
+                        <h2 class="mb-lg-4 mb-0">Know about problems before they grow</h2>
+                        <a href="#" class="notify-btn">Get alerts on launch day</a>
+                    </div>
+                    <div class="right-bottom d-flex justify-content-start align-items-start w-100">
+                        <div class="right-items d-flex flex-column" style="gap: 20px;">
+                            <div class="right-item-top d-flex justify-content-center align-items-center">
+                                <i class="bi bi-bullseye right-icon" style="font-size: 20px;"></i>
+                            </div>
+                            <div class="right-item-bottom">
+                                <h3>Threshold alerts</h3>
+                                <p class="m-0">Once it crosses the line, you get an alert with both value and reason.</p>
+                            </div>
+                        </div>
+                        <div class="right-items d-flex flex-column" style="gap: 20px;">
+                            <div class="right-item-top d-flex justify-content-center align-items-center">
+                                <i class="bi bi-graph-up-arrow right-icon" style="font-size: 20px;"></i>
+                            </div>
+                            <div class="right-item-bottom">
+                                <h3>Built-in context</h3>
+                                <p class="m-0">Each alert gives full trend context, not just a warning number.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="left-img-wrap h-100 position-relative">
+                    <img src="images/left-image.png" alt="image" class="img-fluid object-fit-cover w-100 h-100 d-block rounded-4">
+                    <div class="dashboard-img-wrap">
+                    <img src="images/dashboard-image.svg" alt="dashboard" class="w-100 h-100 object-fit-contain dashboard-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonial section --> 
+<section class="container-fluid testimonial-section">
+    <div class="container">
+        <div class="section-center-title d-flex flex-column justify-content-start align-items-center text-center" style="gap: 12px; margin-bottom: clamp(32px, 4.22vw, 50px);">
+            <span class="badge pre-badge">Early users</span>
+            <h2>What beta testers say</h2>
+            <p class="m-0">Lock in your rate prior to public launch. Founding members keep this forever.</p>
+        </div>
+    </div>
+    <div class="testimonial-marquee-wrap overflow-hidden position-relative w-100" style="margin-bottom: clamp(32px, 4.22vw, 50px);">
+        <div class="testimonial-marquee-list">
+            <div class="testimonial-marquee-items d-flex gap-2 align-items-stretch">
+                <div class="testimonial-item d-flex flex-column">
+                    <div class="testimonial-top d-flex flex-column flex-grow-1" style="gap: 20px;">
+                        <div class="star-img">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="m-0">MetricFlow took the place of three dashboards for us. Mornings feel faster, and the whole team shares one source.</p>
+                    </div>
+                    <div class="testimonial-bottom d-flex gap-2">
+                        <div class="avatar-img overflow-hidden">
+                            <img src="images/avatar-img-1.jpg" alt="avatar" class="img-fluid object-fit-cover w-100 h-100">
+                        </div>
+                        <div class="testimonial-info d-flex flex-column gap-1">
+                            <div class="testimonial-name">Emily Carter</div>
+                            <div class="testimonial-position">Head of Product, MetricFlow</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item d-flex flex-column">
+                    <div class="testimonial-top d-flex flex-column flex-grow-1" style="gap: 20px;">
+                        <div class="star-img">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="m-0">Setup finished in minutes, and the insights proved valuable right away. Now it has become a tool we check every day.</p>
+                    </div>
+                    <div class="testimonial-bottom d-flex gap-2">
+                        <div class="avatar-img overflow-hidden">
+                            <img src="images/avatar-img-2.jpg" alt="avatar" class="img-fluid object-fit-cover w-100 h-100">
+                        </div>
+                        <div class="testimonial-info d-flex flex-column gap-1">
+                            <div class="testimonial-name">Daniel Kim</div>
+                            <div class="testimonial-position">Founder, GrowthNest</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item d-flex flex-column">
+                    <div class="testimonial-top d-flex flex-column flex-grow-1" style="gap: 20px;">
+                        <div class="star-img">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="m-0">Every integration ran smoothly, and the reports let us catch issues early before escalation. Strongly recommend it.</p>
+                    </div>
+                    <div class="testimonial-bottom d-flex gap-2">
+                        <div class="avatar-img overflow-hidden">
+                            <img src="images/avatar-img-3.jpg" alt="avatar" class="img-fluid object-fit-cover w-100 h-100">
+                        </div>
+                        <div class="testimonial-info d-flex flex-column gap-1">
+                            <div class="testimonial-name">Priya Shah</div>
+                            <div class="testimonial-position">Operations Manager, ScaleForge</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item d-flex flex-column">
+                    <div class="testimonial-top d-flex flex-column flex-grow-1" style="gap: 20px;">
+                        <div class="star-img">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="m-0">All of our core metrics now sit under one roof. Its intuitive layout helps everyone across our entire team stay fully aligned.</p>
+                    </div>
+                    <div class="testimonial-bottom d-flex gap-2">
+                        <div class="avatar-img overflow-hidden">
+                            <img src="images/avatar-img-4.jpg" alt="avatar" class="img-fluid object-fit-cover w-100 h-100">
+                        </div>
+                        <div class="testimonial-info d-flex flex-column gap-1">
+                            <div class="testimonial-name">Marcus Reed</div>
+                            <div class="testimonial-position">Co-founder, BrightMetrics</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item d-flex flex-column">
+                    <div class="testimonial-top d-flex flex-column flex-grow-1" style="gap: 20px;">
+                        <div class="star-img">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="m-0">Alerts alone save us hours every week. Rather than hunting for reports, our team spends time making smarter choices.</p>
+                    </div>
+                    <div class="testimonial-bottom d-flex gap-2">
+                        <div class="avatar-img overflow-hidden">
+                            <img src="images/avatar-img-5.jpg" alt="avatar" class="img-fluid object-fit-cover w-100 h-100">
+                        </div>
+                        <div class="testimonial-info d-flex flex-column gap-1">
+                            <div class="testimonial-name">Sophia Benett</div>
+                            <div class="testimonial-position">Marketing Director, Elevate Labs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-marquee-items d-flex gap-2 align-items-stretch" aria-hidden="true">
+                <div class="testimonial-item d-flex flex-column">
+                    <div class="testimonial-top d-flex flex-column flex-grow-1" style="gap: 20px;">
+                        <div class="star-img">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="m-0">MetricFlow took the place of three dashboards for us. Mornings feel faster, and the whole team shares one source.</p>
+                    </div>
+                    <div class="testimonial-bottom d-flex gap-2">
+                        <div class="avatar-img overflow-hidden">
+                            <img src="images/avatar-img-1.jpg" alt="avatar" class="img-fluid object-fit-cover w-100 h-100">
+                        </div>
+                        <div class="testimonial-info d-flex flex-column gap-1">
+                            <div class="testimonial-name">Emily Carter</div>
+                            <div class="testimonial-position">Head of Product, MetricFlow</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item d-flex flex-column">
+                    <div class="testimonial-top d-flex flex-column flex-grow-1" style="gap: 20px;">
+                        <div class="star-img">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="m-0">Setup finished in minutes, and the insights proved valuable right away. Now it has become a tool we check every day.</p>
+                    </div>
+                    <div class="testimonial-bottom d-flex gap-2">
+                        <div class="avatar-img overflow-hidden">
+                            <img src="images/avatar-img-2.jpg" alt="avatar" class="img-fluid object-fit-cover w-100 h-100">
+                        </div>
+                        <div class="testimonial-info d-flex flex-column gap-1">
+                            <div class="testimonial-name">Daniel Kim</div>
+                            <div class="testimonial-position">Founder, GrowthNest</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item d-flex flex-column">
+                    <div class="testimonial-top d-flex flex-column flex-grow-1" style="gap: 20px;">
+                        <div class="star-img">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="m-0">Every integration ran smoothly, and the reports let us catch issues early before escalation. Strongly recommend it.</p>
+                    </div>
+                    <div class="testimonial-bottom d-flex gap-2">
+                        <div class="avatar-img overflow-hidden">
+                            <img src="images/avatar-img-3.jpg" alt="avatar" class="img-fluid object-fit-cover w-100 h-100">
+                        </div>
+                        <div class="testimonial-info d-flex flex-column gap-1">
+                            <div class="testimonial-name">Priya Shah</div>
+                            <div class="testimonial-position">Operations Manager, ScaleForge</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item d-flex flex-column">
+                    <div class="testimonial-top d-flex flex-column flex-grow-1" style="gap: 20px;">
+                        <div class="star-img">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="m-0">All of our core metrics now sit under one roof. Its intuitive layout helps everyone across our entire team stay fully aligned.</p>
+                    </div>
+                    <div class="testimonial-bottom d-flex gap-2">
+                        <div class="avatar-img overflow-hidden">
+                            <img src="images/avatar-img-4.jpg" alt="avatar" class="img-fluid object-fit-cover w-100 h-100">
+                        </div>
+                        <div class="testimonial-info d-flex flex-column gap-1">
+                            <div class="testimonial-name">Marcus Reed</div>
+                            <div class="testimonial-position">Co-founder, BrightMetrics</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item d-flex flex-column">
+                    <div class="testimonial-top d-flex flex-column flex-grow-1" style="gap: 20px;">
+                        <div class="star-img">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="m-0">Alerts alone save us hours every week. Rather than hunting for reports, our team spends time making smarter choices.</p>
+                    </div>
+                    <div class="testimonial-bottom d-flex gap-2">
+                        <div class="avatar-img overflow-hidden">
+                            <img src="images/avatar-img-5.jpg" alt="avatar" class="img-fluid object-fit-cover w-100 h-100">
+                        </div>
+                        <div class="testimonial-info d-flex flex-column gap-1">
+                            <div class="testimonial-name">Sophia Benett</div>
+                            <div class="testimonial-position">Marketing Director, Elevate Labs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="states-list d-flex align-items-center justify-content-center">
+            <div class="stat-item d-flex flex-column align-items-center justify-content-center">
+                <div class="stat-icon-wrap">
+                    <h2 class="m-0">1,957</h2>
+                </div>
+                <div class="stat-text">On the waitlist</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item d-flex flex-column align-items-center justify-content-center">
+                <div class="stat-icon-wrap">
+                    <h2 class="m-0">12</h2>
+                </div>
+                <div class="stat-text">Integrations</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item d-flex flex-column align-items-center justify-content-center">
+                <div class="stat-icon-wrap">
+                    <h2 class="m-0">5 min</h2>
+                </div>
+                <div class="stat-text">To first insight</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item d-flex flex-column align-items-center justify-content-center">
+                <div class="stat-icon-wrap">
+                    <h2 class="m-0">4.9<span style="color: #ffbb28;">*</span></h2>
+                </div>
+                <div class="stat-text">From 12,400+ reviews</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Access CTA section -->
+<section class="container-fluid access-cta-section">
+    <div class="container overflow-hidden position-relative access-cta-sub-section">
+        <video autoplay muted loop playsinline poster="images/hero-bg.jpg" class="access-cta-sub-section-video rounded-4">
+            <source src="images/hero-bg-video.mp4" type="video/mp4">
+            <source src="images/hero_bg_video.webm" type="video/webm">
+        </video>
+        <div class="access-cta-stop">
+            <div class="access-cta-section-badge text-white text-center">Launching Friday, July 30</div>
+            <h2 class="text-white text-center mb-0">Be first. Lock <em class="access-heading-alt">your price.</em></h2>
+            <p class="text-center">Waitlist members get early access plus launch-day pricing. Forever.</p>
+            <form action="#" method="post" class="form-wrap">
+                <input type="email" class="form-wrap-control" placeholder="Enter your email" required name="email">
+                <button type="submit" class="access-cta-btn">Get early access <span>→</span></button>
+            </form>
+        </div>
+        <div class="access-cta-middle position-relative d-flex">
+            <div>Download on the:</div>
+            <div class="access-cta-wrap d-flex align-items-center justify-content-center" style="gap: clamp(8px, 1.011vw, 12px);">
+                <div class="download-item d-flex flex-column align-items-center justify-content-center">
+                    <img src="images/download-icon1.svg" alt="download icon" class="img-fluid object-fit-cover">
+                </div>
+                <div class="download-item d-flex flex-column align-items-center justify-content-center">
+                    <img src="images/download-icon2.svg" alt="download icon" class="img-fluid object-fit-cover">
+                </div>
+            </div>
+        </div>
+        <div class="access-cta-bottom position-relative">
+            <img src="images/dashboard-three-img.webp" alt="dashboard" class="img-fluid object-fit-contain">
+        </div>
+    </div>
+</section>
+
+<!-- Pricing section -->
+<section class="container-fluid pricing-section" id="pricing">
+    <div class="container">
+        <div class="pricing-center-title d-flex position-relative flex-column align-items-center justify-content-start text-center">
+            <span class="badge pre-badge">Pricing</span>
+            <h2>Launch offer, today only</h2>
+            <p class="m-0">Lock in early supporter pricing before we launch. These rates are available for a limited time.</p>
+        </div>
+        <div class="pricing-toggle d-flex align-items-center justify-content-center" style="gap: clamp(10px, 1.69vw, 20px);">
+            <div>Monthly</div>
+            <div class="toggle">
+                <div class="toggle-circle"></div>
+            </div>
+            <div class="offer-item">
+                <div>Annual</div>
+                <div class="offer-badge">20% off</div>
+            </div>
+        </div>
+        <div class="row g-3 align-items-stretch">
+            <div class="col-12 col-md-6 col-lg-4 order-1">
+                <div class="pricing-item w-100 h-100">
+                    <div class="pricing-top d-flex flex-column position-relative">
+                        <div class="pricing-title">Starter</div>
+                        <div class="pricing-price-wrap d-flex justify-content-start align-items-end gap-1">
+                            <h2 class="pricing-price m-0">$0</h2>
+                            <div class="pricing-price-content">/forever free</div>
+                        </div>
+                        <p class="pricing-description">Good for individuals who need basic visibility. One workspace, no credit card needed.</p>
+                        <a href="#" class="btn-black">Get started free</a>
+                    </div>
+                    <div class="pricing-bottom d-flex position-relative flex-column">
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">Up to 2 integrations</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">7-day data history</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">3 dashboard widgets</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">Alerts & notifications</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">Shareable reports</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">AI anomaly detection</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">Priority support</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-12 col-lg-4 order-3 order-lg-2">
+                <div class="pricing-item w-100 h-100">
+                    <div class="most-popular-badge">Most Popular</div>
+                    <div class="pricing-top d-flex flex-column position-relative">
+                        <div class="pricing-title">Pro</div>
+                        <div class="pricing-price-wrap d-flex justify-content-start align-items-end gap-1">
+                            <h2 class="pricing-price m-0" id="pricingPrice">$19</h2>
+                            <div class="pricing-price-content" id="pricingPriceContent">/month</div>
+                        </div>
+                        <div class="pricing-offer-item d-flex align-items-center justify-content-start" style="gap: 12px;">
+                            <div class="pricing-offer" id="pricingOffer">$39/mo</div>
+                            <div class="pricing-offer-badge" id="pricingOfferBadge">Save 51%-Launch offer</div>
+                        </div>
+                        <p class="pricing-description">For founders who need the full picture. All integrations, unlimited history, smart alerts.</p>
+                        <a href="#" class="bg-gradient-btn">Join waitlist - lock price</a>
+                    </div>
+                    <div class="pricing-bottom d-flex position-relative flex-column">
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">All 12 integrations</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">Unlimited data history</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">Unlimited widgets</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">Alerts & Slack notifications</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">Shareable reports</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">AI anomaly detection</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 order-2 order-lg-3">
+                <div class="pricing-item w-100 h-100">
+                    <div class="pricing-top d-flex flex-column position-relative">
+                        <div class="pricing-title">Lifetime Deal</div>
+                        <div class="pricing-price-wrap d-flex justify-content-start align-items-end gap-1">
+                            <h2 class="pricing-price m-0">$149</h2>
+                            <div class="pricing-price-content">/one-time</div>
+                        </div>
+                        <div class="pricing-offer-item d-flex align-items-center justify-content-start" style="gap: 12px;">
+                            <div class="pricing-offer">$468/year</div>
+                            <div class="pricing-offer-badge">Save 68%-47 spots left</div>
+                        </div>
+                        <p class="pricing-description">Pay once, use forever. Every future feature included. No subscription, ever.</p>
+                        <a href="#" class="btn-black">Get started free</a>
+                    </div>
+                    <div class="pricing-bottom d-flex position-relative flex-column">
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">Everything in pro</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">All future integrations</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">Priority support</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">Early access to new features</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">Private community access</div>
+                        </div>
+                        <div class="pricing-list d-flex gap-2 align-items-center">
+                            <i class="bi bi-chevron-right pricing-list-icon"></i>
+                            <div class="pricing-list-text">No price increases, ever</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ section -->
+<section class="container-fluid faq-section" id="faqs">
+    <div class="container">
+        <div class="pricing-center-title faq-center-title d-flex position-relative flex-column align-items-center justify-content-start text-center">
+            <span class="badge pre-badge">Good to know</span>
+            <h2 class="m-0">Frequently asked questions</h2>
+        </div>
+        <div class="accordion" id="accordionPanelsStayOpenExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true" aria-controls="panelsStayOpen-collapseOne"><span>When does MetricFlow launch?</span></button>
+                </h2>
+                <div class="accordion-collapse collapse show" id="panelsStayOpen-collapseOne">
+                    <div class="accordion-body">
+                        We go live on platform on Friday, July 30. Waitlist members get access 24 hours before the public launch.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo"><span>Is the launch pricing permanent?</span></button>
+                </h2>
+                <div class="accordion-collapse collapse" id="panelsStayOpen-collapseTwo">
+                    <div class="accordion-body">
+                        Yes. If you join during launch week, your price is locked in forever. We will never charge you more than what you signed up at.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree"><span>Do I need technical skills to set it up?</span></button>
+                </h2>
+                <div class="accordion-collapse collapse" id="panelsStayOpen-collapseThree">
+                    <div class="accordion-body">
+                        None. Every integration uses OAuth - click, authorize, done. No API keys, no developer time, no setup calls
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseFour" aria-expanded="false" aria-controls="panelsStayOpen-collapseFour"><span>What if I need an integration that is not listed?</span></button>
+                </h2>
+                <div class="accordion-collapse collapse" id="panelsStayOpen-collapseFour">
+                    <div class="accordion-body">
+                        Submit a request and we prioritize by demand. Lifetime deal holders automatically get all new integrations as they ship.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseFive" aria-expanded="false" aria-controls="panelsStayOpen-collapseFive"><span>What happens to lifetime holders if you raise prices?</span></button>
+                </h2>
+                <div class="accordion-collapse collapse" id="panelsStayOpen-collapseFive">
+                    <div class="accordion-body">
+                        Nothing changes for you. Your access is permanent and your features are grandfathered. That is the entire point of the deal.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured section -->
+<section class="container-fluid featured-section">
+    <div class="container">
+        <div class="featured-pre-title text-center">Featured on</div>
+        <div class="row justify-content-center g-3">
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="featured-card d-flex align-items-center justify-content-start">
+                    <div class="featured-card-round d-flex align-items-center justify-content-center flex-column">
+                        <img src="images/featured-icon1.svg" alt="featured icon" class="img-fluid object-fit-contain">
+                    </div>
+                    <div class="featured-card-info d-flex flex-column gap-1">
+                        <div class="featured-card-text">Featured on</div>
+                        <div class="featured-card-title">LaunchNest</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="featured-card d-flex align-items-center justify-content-start">
+                    <div class="featured-card-round d-flex align-items-center justify-content-center flex-column">
+                        <img src="images/featured-icon2.svg" alt="featured icon" class="img-fluid object-fit-contain">
+                    </div>
+                    <div class="featured-card-info d-flex flex-column gap-1">
+                        <div class="featured-card-text">Featured on</div>
+                        <div class="featured-card-title">Prodigy.list</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="featured-card d-flex align-items-center justify-content-start">
+                    <div class="featured-card-round d-flex align-items-center justify-content-center flex-column">
+                        <img src="images/featured-icon3.svg" alt="featured icon" class="img-fluid object-fit-contain">
+                    </div>
+                    <div class="featured-card-info d-flex flex-column gap-1">
+                        <div class="featured-card-text">Featured on</div>
+                        <div class="featured-card-title">Boost0.io</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="featured-card d-flex align-items-center justify-content-start">
+                    <div class="featured-card-round d-flex align-items-center justify-content-center flex-column">
+                        <img src="images/featured-icon4.svg" alt="featured icon" class="img-fluid object-fit-contain">
+                    </div>
+                    <div class="featured-card-info d-flex flex-column gap-1">
+                        <div class="featured-card-text">Featured on</div>
+                        <div class="featured-card-title">VentureBuzz</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="featured-card d-flex align-items-center justify-content-start">
+                    <div class="featured-card-round d-flex align-items-center justify-content-center flex-column">
+                        <img src="images/featured-icon5.svg" alt="featured icon" class="img-fluid object-fit-contain">
+                    </div>
+                    <div class="featured-card-info d-flex flex-column gap-1">
+                        <div class="featured-card-text">Featured on</div>
+                        <div class="featured-card-title">Nineify.tools</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="featured-card d-flex align-items-center justify-content-start">
+                    <div class="featured-card-round d-flex align-items-center justify-content-center flex-column">
+                        <img src="images/featured-icon6.svg" alt="featured icon" class="img-fluid object-fit-contain">
+                    </div>
+                    <div class="featured-card-info d-flex flex-column gap-1">
+                        <div class="featured-card-text">Find us on</div>
+                        <div class="featured-card-title">Hunted.Space</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+
+    <div class="container footer-container">
+
+        <!-- CTA SECTION -->
+        <div class="footer-cta">
+            <div class="row align-items-center h-100">
+
+                <!-- CTA LEFT -->
+                <div class="col-lg-7">
+                    <h2 class="footer-cta-title">
+                        Ready to see all
+                        <br>
+                        your <span>numbers?</span>
+                    </h2>
+                </div>
+
+                <!-- CTA RIGHT -->
+                <div class="col-lg-5">
+                    <form class="footer-cta-form">
+
+                        <input
+                            type="email"
+                            class="form-control footer-email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                        <button type="submit" class="btn footer-submit-btn">
+                            Get started <span>→</span>
+                        </button>
+
+                        <p class="footer-cta-note">
+                            Join <strong>2,149 founders</strong> already on the list.
+                            Free, no spam.
+                        </p>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- FOOTER CONTENT -->
+        <div class="row footer-content">
+
+            <!-- BRAND COLUMN -->
+            <div class="col-lg-7 col-md-6">
+
+                <div class="footer-brand">
+
+                    <div class="footer-logo">
+                        <a href="#top">
+                            <img src="images/footer-logo.png" alt="MetricFlow Logo">
+                            <span>MetricFlow</span>
+                        </a>
+                    </div>
+
+                    <p class="footer-description">
+                        One dashboard for every
+                        <br>
+                        number that runs your business.
+                    </p>
+
+                    <!-- SOCIAL LINKS -->
+                    <div class="footer-social-links">
+
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24">
+                                <rect x="4" y="4" width="16" height="16" rx="4"/>
+                                <circle cx="12" cy="12" r="3.5"/>
+                                <circle cx="17.5" cy="6.8" r="0.8" fill="currentColor" stroke="none"/>
+                            </svg>
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+                            <span class="social-letter">f</span>
+                        </a>
+
+                        <a href="#" aria-label="X">
+                            <span class="social-letter social-x">𝕏</span>
+                        </a>
+
+                        <a href="#" aria-label="LinkedIn">
+                            <span class="social-letter social-in">in</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- LINKS COLUMN -->
+            <div class="col-lg-5 col-md-6">
+
+                <div class="row footer-links-row">
+
+                    <!-- PAGES LINKS -->
+                    <div class="col-6">
+
+                        <h5 class="footer-links-heading">
+                            Pages links
+                        </h5>
+
+                        <ul class="footer-links-list">
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">Post Launch</a></li>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Roadmap</a></li>
+                            <li><a href="#">Waitlist</a></li>
+                            <li><a href="#">Contact</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- UTILITY LINKS -->
+                    <div class="col-6">
+
+                        <h5 class="footer-links-heading">
+                            Utility links
+                        </h5>
+
+                        <ul class="footer-links-list">
+                            <li><a href="#">Style Guide</a></li>
+                            <li><a href="#">Instructions</a></li>
+                            <li><a href="#">Changelog</a></li>
+                            <li><a href="#">Licenses</a></li>
+                            <li><a href="#">Error 404</a></li>
+                            <li><a href="#">Password Protected</a></li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <div class="footer-divider"></div>
+    <p class="m-0 footer-copyright">Designed by Arun Pratap Singh</p>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
